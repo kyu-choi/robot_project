@@ -1,0 +1,26 @@
+{
+    "Lidar_1": {
+        "total_readings": 20,
+        "anomaly_count": 8,
+        "threshold": 80.5,
+        "mean": 74.57,
+        "max": 99.0,
+        "min": 50.2
+    },
+    "Lidar_2": {
+        "total_readings": 20,
+        "anomaly_count": 11,
+        "threshold": 75.0,
+        "mean": 78.34,
+        "max": 95.8,
+        "min": 60.1
+    },
+    "Ultrasonic": {
+        "total_readings": 20,
+        "anomaly_count": 13,
+        "threshold": 70.0,
+        "mean": 75.27,
+        "max": 93.0,
+        "min": 54.6
+    }
+}

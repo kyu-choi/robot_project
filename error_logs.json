@@ -1,0 +1,14 @@
+[
+    {
+        "timestamp": "2024-05-20 12:00:02",
+        "message": "Motor overheat detected"
+    },
+    {
+        "timestamp": "2024-05-20 12:00:04",
+        "message": "Lidar connection lost"
+    },
+    {
+        "timestamp": "2024-05-20 12:00:06",
+        "message": "IMU calibration failed"
+    }
+]
