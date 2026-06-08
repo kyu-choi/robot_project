@@ -1,1 +1,26 @@
 .venv/
+.codex
+.codex/
+.claude/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Third-party lecture materials and private calibration captures
+/강의자료/
+/calib_images/
+/docs/lectures/
+
+# Downloaded models and binary artifacts
+*.pt
+*.pkl
+*.mp4
+
+# Root-level source images and generated visual results
+/*.jpg
+/*.png
+
+# Generated runtime logs
+*_log.txt
+/nis_log.csv
+/detection_log.json
